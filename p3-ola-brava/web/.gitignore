@@ -1,0 +1,5 @@
+# WordPress entero (se descarga solo) y lo que se genera: no va a Git
+wordpress/
+trabajo/exportar/
+# tu número de usuario (cada ordenador el suyo)
+.env
